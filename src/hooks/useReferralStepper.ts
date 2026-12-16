@@ -229,6 +229,8 @@ export function useReferralStepper(
         phone: phoneWithCode,
         channel: "sms",
         storeId: storeId || (allowGenericRegistration ? undefined : getValues("supermarket")) || undefined,
+        // ponytail: sólo esta landing sale por el shortcode 912608 (certificación T-Mobile).
+        shortcode: typeof window !== "undefined" && window.location.pathname.startsWith("/win-a-weekly-tv"),
       });
       if (!response.success) {
         throw { response: { data: { ...response.data, error: response.message } } };

@@ -130,6 +130,7 @@ export default function LoginWithOTP() {
       const { data } = await otpService.sendOtp({
         phone: onlyDigits,
         channel: "sms",
+        shortcode: true,
       });
       setStep("otp");
       setResendTimer(OTP_TIMER);
@@ -158,6 +159,7 @@ export default function LoginWithOTP() {
       const { data } = await otpService.sendOtp({
         phone: onlyDigits,
         channel: "sms",
+        shortcode: true,
       });
       setResendTimer(OTP_TIMER);
       setResendLeft(data?.resendLeft);

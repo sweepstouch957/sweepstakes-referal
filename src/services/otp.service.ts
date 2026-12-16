@@ -4,6 +4,8 @@ export interface SendOtpDto {
   phone: string;
   channel: "sms" | "whatsapp";
   storeId?: string;
+  /** Enviar desde el shortcode 912608 (sólo win-a-weekly-tv, certificación T-Mobile). */
+  shortcode?: boolean;
 }
 
 export interface VerifyOtpDto {
