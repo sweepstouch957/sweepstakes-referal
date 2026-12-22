@@ -4,10 +4,10 @@ const jakarta = Plus_Jakarta_Sans({ subsets: ["latin"], weight: ["500", "600", "
 
 export const metadata = {
   title: "Mis sorteos | Sweepstouch",
-  description: "Tus tickets y los sorteos donde participas, en todas tus tiendas.",
+  description: "Tus tickets y los sorteos donde participas.",
   openGraph: {
     title: "Mis sorteos | Sweepstouch",
-    description: "Tus tickets y los sorteos donde participas, en todas tus tiendas.",
+    description: "Tus tickets y los sorteos donde participas.",
     images: [{ url: "/mis-sorteos/cover.webp", width: 1280, height: 1280 }],
   },
 };

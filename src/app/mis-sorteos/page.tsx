@@ -319,7 +319,7 @@ export default function MisSorteosPage() {
                 <img src={`${IMG}/cover.webp`} alt="" />
               </div>
               <h1 className={s.lgTitle}>Mis sorteos</h1>
-              <p className={s.lgSub}>Tus tickets y tus sorteos, en todas tus tiendas.</p>
+              <p className={s.lgSub}>Tus tickets y tus sorteos.</p>
               <form
                 className={s.lgCard}
                 noValidate
